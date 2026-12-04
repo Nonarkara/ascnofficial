@@ -1,0 +1,55 @@
+{
+  "note": "These findings existed when the design law was adopted in this repository. They are a WORK QUEUE, not a clearance and not a naming. A naming has an owner, a reason, an anchor and an expiry; this file has none of those. Every entry stays here until it is fixed, or until STYLE.md names the choice on purpose (owner, reason, anchor, expiry). The gate does not fail on these, and it does fail on anything new. The key is the rule and the file, not the line: a line moves when the file is edited, and a queue that empties itself when the code shifts is not a queue.",
+  "created": "2026-12-04",
+  "tool": "non-slop",
+  "entries": [
+    {
+      "key": "accent-border-card@styles.css",
+      "rule": "accent-border-card",
+      "file": "styles.css",
+      "severity": "P2"
+    },
+    {
+      "key": "default-font@index.html",
+      "rule": "default-font",
+      "file": "index.html",
+      "severity": "P1"
+    },
+    {
+      "key": "eyebrow-caps@styles.css",
+      "rule": "eyebrow-caps",
+      "file": "styles.css",
+      "severity": "P2"
+    },
+    {
+      "key": "glass@styles.css",
+      "rule": "glass",
+      "file": "styles.css",
+      "severity": "P1"
+    },
+    {
+      "key": "heavy-image@logos/axiom.png",
+      "rule": "heavy-image",
+      "file": "logos/axiom.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@logos/retl.png",
+      "rule": "heavy-image",
+      "file": "logos/retl.png",
+      "severity": "P2"
+    },
+    {
+      "key": "reduced-motion@styles.css",
+      "rule": "reduced-motion",
+      "file": "styles.css",
+      "severity": "P1"
+    },
+    {
+      "key": "type-scale@styles.css",
+      "rule": "type-scale",
+      "file": "styles.css",
+      "severity": "P2"
+    }
+  ]
+}
