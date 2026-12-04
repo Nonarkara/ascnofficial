@@ -4,7 +4,9 @@
   "private": true,
   "type": "commonjs",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "check:slop": "node .non-slop/bin/non-slop.mjs scan . --baseline non-slop-baseline.json --fail-on=P1",
+    "check": "npm run check:slop"
   },
   "dependencies": {
     "google-trends-api": "^4.9.2"
