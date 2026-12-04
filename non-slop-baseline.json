@@ -7,49 +7,57 @@
       "key": "accent-border-card@styles.css",
       "rule": "accent-border-card",
       "file": "styles.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "default-font@index.html",
       "rule": "default-font",
       "file": "index.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@styles.css",
       "rule": "eyebrow-caps",
       "file": "styles.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "glass@styles.css",
       "rule": "glass",
       "file": "styles.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "heavy-image@logos/axiom.png",
       "rule": "heavy-image",
       "file": "logos/axiom.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@logos/retl.png",
       "rule": "heavy-image",
       "file": "logos/retl.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
-      "key": "reduced-motion@styles.css",
+      "key": "reduced-motion",
       "rule": "reduced-motion",
       "file": "styles.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "project"
     },
     {
       "key": "type-scale@styles.css",
       "rule": "type-scale",
       "file": "styles.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     }
   ]
 }
